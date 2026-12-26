@@ -1,0 +1,16 @@
+# TDM-RESERVATION (machine-readable text-and-data-mining opt-out) - DRAFT
+# Expresses the Article 4(3) Directive (EU) 2019/790 reservation for
+# LicenseRef-NOCLAUDE-AFL-1.1. Serve this alongside the work (e.g. as
+# /tdmrep.json or an HTTP header) so crawlers can read it mechanically;
+# prose in a LICENSE file is a weak "appropriate manner" claim on its own.
+# Does NOT reserve against the Article 3 scientific-research exception.
+{
+  "tdm-reservation": 1,
+  "license-ref": "LicenseRef-NOCLAUDE-AFL-1.1",
+  "base-license": "AFL-1.1",
+  "status": "draft",
+  "reserved-against": ["anthropic-pbc", "affiliates", "agents", "claude-systems"],
+  "scope": "text-and-data-mining",
+  "eu-directive": "2019/790 Art. 4(3)",
+  "not-reserved-against": ["Art. 3 scientific research TDM (non-waivable, Art. 7(1))"]
+}

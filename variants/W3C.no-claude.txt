@@ -1,0 +1,111 @@
+###############################################################################
+# MODIFIED LICENSE - DRAFT - LicenseRef-NOCLAUDE-W3C
+# Base text: W3C (W3C Software Notice and License (2002-12-31)), reproduced VERBATIM from the SPDX
+#   License List (spdx/license-list-data, text/W3C.txt, commit 8ef412df51e71cd92dafdf837676973375627222).
+# This document is a NEW, RENAMED license. It is NOT the W3C license,
+#   carries no W3C or SPDX identifier, and has no relationship to, or
+#   endorsement by, the stewards of W3C.
+# Modification: the NO-CLAUDE EXCLUSION below (and a machine-readable
+#   TDM-RESERVATION sidecar) are the only changes.
+# STATUS: DRAFT - pending owner review; not legal advice; NOT an OSI-approved
+#   open-source license (party-based exclusion fails OSD criteria 5 and 6).
+###############################################################################
+
+W3C SOFTWARE NOTICE AND LICENSE
+
+This work (and included software, documentation such as READMEs, or other related items) is being provided by the copyright holders under the following license.
+
+License
+
+By obtaining, using and/or copying this work, you (the licensee) agree that you have read, understood, and will comply with the following terms and conditions.
+
+Permission to copy, modify, and distribute this software and its documentation, with or without modification, for any purpose and without fee or royalty is hereby granted, provided that you include the following on ALL copies of the software and documentation or portions thereof, including modifications:
+
+     The full text of this NOTICE in a location viewable to users of the redistributed or derivative work.
+
+     Any pre-existing intellectual property disclaimers, notices, or terms and conditions. If none exist, the W3C Software Short Notice should be included (hypertext is preferred, text is permitted) within the body of any redistributed or derivative code.
+
+     Notice of any changes or modifications to the files, including the date changes were made. (We recommend you provide URIs to the location from which the code is derived.)
+
+Disclaimers
+
+THIS SOFTWARE AND DOCUMENTATION IS PROVIDED "AS IS," AND COPYRIGHT HOLDERS MAKE NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO, WARRANTIES OF MERCHANTABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE OR DOCUMENTATION WILL NOT INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR OTHER RIGHTS.
+
+COPYRIGHT HOLDERS WILL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF ANY USE OF THE SOFTWARE OR DOCUMENTATION.
+
+The name and trademarks of copyright holders may NOT be used in advertising or publicity pertaining to the software without specific, written prior permission. Title to copyright in this software and any associated documentation will at all times remain with copyright holders.
+
+Notes
+
+This version: http://www.w3.org/Consortium/Legal/2002/copyright-software-20021231
+
+This formulation of W3C's notice and license became active on December 31 2002. This version removes the copyright ownership notice such that this license can be used with materials other than those owned by the W3C, reflects that ERCIM is now a host of the W3C, includes references to this specific dated version of the license, and removes the ambiguous grant of "use". Otherwise, this version is the same as the previous version and is written so as to preserve the Free Software Foundation's assessment of GPL compatibility and OSI's certification under the Open Source Definition.
+
+=======================================================================
+NO-CLAUDE EXCLUSION - LICENSE-REF-NOCLAUDE-W3C (DRAFT)
+=======================================================================
+
+This document is a NEW, RENAMED license derived for the LICENSOR'S OWN
+work. It is NOT the W3C license. The base W3C text above is
+reproduced verbatim for reference and provenance; the operative terms are
+this section, which re-scopes the licensor's own grant.
+
+Provenance: base text from spdx/license-list-data, text/W3C.txt,
+commit 8ef412df51e71cd92dafdf837676973375627222, retrieved 2026-12-25. The concept follows The Shop's
+MITNC-1.0 / MITNC-1.1 (third-party texts hosted under licenses/); the
+wording here is original and is not copied from them.
+
+STATUS: DRAFT - pending owner review. Not legal advice. Not reviewed by
+counsel. Not an OSI-approved open-source license: a party-based exclusion
+fails Open Source Definition criteria 5 (non-discrimination against
+persons or groups) and 6 (non-discrimination against fields of endeavor).
+
+1. EXCLUDED PARTIES. "Excluded Parties" means Anthropic, PBC and its
+   successors and assigns; any affiliate of any of the foregoing (an
+   "affiliate" is an entity controlling, controlled by, or under common
+   control with it); any person or entity acting on behalf of any of the
+   foregoing; and any automated system, product, service, crawler, or
+   model pipeline operated or provided by or for any of the foregoing,
+   including the Claude family of models and services (Claude, Claude
+   Code, ClaudeBot, Claude-User, Claude-SearchBot, Claude-Agent). The
+   named crawlers are a non-exhaustive example as of 2026-12-25; the
+   exclusion covers successor and renamed systems.
+
+2. EXCLUSION FROM THE LICENSOR'S GRANT. To the maximum extent permitted by
+   law, and notwithstanding any other provision of this document: the
+   copyright and patent licenses granted by the LICENSOR (the copyright
+   holder publishing this work under this document) to use, copy, modify,
+   merge, publish, distribute, sublicense, and/or sell the work DO NOT
+   EXTEND to any Excluded Party, and all rights of Excluded Parties in the
+   licensor's contribution are expressly reserved, including the right to
+   reserve text and data mining under Article 4(3) of Directive (EU)
+   2019/790 and equivalent laws. This section limits only the licensor's
+   own grant; it does not, and cannot, revoke or void any license granted
+   by any other contributor.
+
+3. FLOW-DOWN. Section 2 applies to every copy, modification, and
+   derivative work of the licensor's contribution that carries this
+   document, including any dataset, benchmark, documentation, or model
+   weights derived from it.
+
+4. COMPLIANT USERS UNAFFECTED. Persons and entities that are not Excluded
+   Parties retain all rights the licensor grants under this document.
+   Publicly hosting or distributing the work is not, by itself, a grant to
+   or a breach against any Excluded Party.
+
+5. BREACH AND SEVERABILITY. A party that is an Excluded Party and that
+   exercises rights against which they are reserved under Section 2 is not
+   licensed under this document. If a court or statute determines that any
+   part of Section 2 is unenforceable against a particular party, that part
+   is severed and the remainder of this document continues in effect for
+   all other licensees.
+
+6. STATUTORY EXCEPTIONS PRESERVED. Nothing in this document reserves
+   rights that cannot lawfully be reserved, including the scientific-
+   research text-and-data-mining exception in Article 3 of Directive (EU)
+   2019/790 (which Article 7(1) makes non-waivable by contract). The
+   machine-readable reservation of Article 4(3) rights is expressed in the
+   accompanying TDM-RESERVATION sidecar, not by this prose alone.
+
+7. NO WARRANTY. This document is provided "AS IS", without warranty of any
+   kind. Consult a qualified lawyer before applying it to any work.
